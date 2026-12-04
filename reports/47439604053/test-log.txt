@@ -1,0 +1,733 @@
+
+> imerzn-playwright-framework@1.0.0 mobile:test
+> wdio run mobile-wdio.conf.ts
+
+
+Execution of 19 workers started at 2026-12-04T22:38:33.828Z
+
+[0-0] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/auth/mobile-login.spec.ts
+[0-0] [STEP] Log in with an unregistered email
+[0-0] [STEP] Verify the login error message
+[0-0] [STEP] Log in with a registered account
+[0-0] [STEP] Verify the Profile screen
+[0-0] [FAILED] Verify the Profile screen: element ("~Profile") still not displayed after 60000ms
+[0-0] Error in "mobile-login.mobile AUTH-002 | Registered user can access the Profile screen"
+Error: Step "Verify the Profile screen" failed: element ("~Profile") still not displayed after 60000ms
+    at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+    at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/auth/mobile-login.spec.ts:51:5)
+[0-0] RETRYING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/auth/mobile-login.spec.ts
+[0-0] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/auth/mobile-login.spec.ts
+[0-0] [STEP] Log in with an unregistered email
+[0-0] [STEP] Verify the login error message
+[0-0] [STEP] Log in with a registered account
+[0-0] [STEP] Verify the Profile screen
+[0-0] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/auth/mobile-login.spec.ts (1 retries)
+[0-1] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/auth/mobile-traveler-signup.spec.ts
+[0-1] [DATA] Traveler email: autotraveler+164789@yopmail.com
+[0-1] [STEP] Open Sign Up as a Traveler
+[0-1] [STEP] Fill in and submit the signup form
+[0-1] [STEP] Verify OTP number
+[0-1] [STEP] Upload and save profile picture
+[0-1] 2026-12-04T22:41:32.773Z WARN webdriver: Request encountered a stale element - terminating request
+[0-1] 2026-12-04T22:41:32.868Z WARN webdriver: Request encountered a stale element - terminating request
+[0-1] [STEP] Select location and submit profile
+[0-1] 2026-12-04T22:41:48.362Z WARN webdriver: Request encountered a stale element - terminating request
+[0-1] 2026-12-04T22:41:48.477Z WARN webdriver: Request encountered a stale element - terminating request
+[0-1] 2026-12-04T22:41:53.313Z WARN webdriver: Request encountered a stale element - terminating request
+[0-1] 2026-12-04T22:41:53.716Z WARN webdriver: Request encountered a stale element - terminating request
+[0-1] [STEP] Verify the traveler is signed in
+[0-1] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/auth/mobile-traveler-signup.spec.ts
+[0-2] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/auth/mobile-localite-signup-and-verify.spec.ts
+[0-2] [DATA] Localite email: autolocalite+531554@yopmail.com
+[0-2] [STEP] Sign up as a new Localite
+[0-2] [STEP] Verify phone number
+[0-2] [STEP] Create the localite profile
+[0-2] 2026-12-04T22:42:25.694Z WARN webdriver: Request encountered a stale element - terminating request
+[0-2] 2026-12-04T22:42:25.876Z WARN webdriver: Request encountered a stale element - terminating request
+[0-2] 2026-12-04T22:42:33.342Z WARN webdriver: Request encountered a stale element - terminating request
+[0-2] 2026-12-04T22:42:33.423Z WARN webdriver: Request encountered a stale element - terminating request
+[0-2] 2026-12-04T22:42:40.913Z WARN webdriver: Request encountered a stale element - terminating request
+[0-2] 2026-12-04T22:42:41.129Z WARN webdriver: Request encountered a stale element - terminating request
+[0-2] [STEP] Close the profile updated popup
+[0-2] [STEP] Sign in to the admin portal
+[0-2] [STEP] Open the new localite in admin Users
+[0-2] [STEP] Mark the localite as Verified
+[0-2] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/auth/mobile-localite-signup-and-verify.spec.ts
+[0-3] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-create-experience.spec.ts
+[0-3] [DATA] Localite email: autolocalite+531554@yopmail.com
+[0-3] [DATA] Experience title: Mobile-Automation Experience - 11950
+[0-3] [STEP] Log in as localite
+[0-3] [STEP] Fill in the Create Experience form
+[0-3] 2026-12-04T22:43:39.324Z WARN webdriver: Request encountered a stale element - terminating request
+[0-3] 2026-12-04T22:43:39.720Z WARN webdriver: Request encountered a stale element - terminating request
+[0-3] 2026-12-04T22:43:55.663Z WARN webdriver: Request encountered a stale element - terminating request
+[0-3] 2026-12-04T22:43:55.840Z WARN webdriver: Request encountered a stale element - terminating request
+[0-3] 2026-12-04T22:44:48.720Z WARN webdriver: Request encountered a stale element - terminating request
+[0-3] 2026-12-04T22:44:49.082Z WARN webdriver: Request encountered a stale element - terminating request
+[0-3] [FAILED] Fill in the Create Experience form: element ("//android.widget.EditText[starts-with(@hint, "Meeting Point")]") still not displayed after 10000ms
+[0-3] Error in "mobile-create-experience.mobile EXP-002 | Localite creates and publishes an experience"
+Error: Step "Fill in the Create Experience form" failed: element ("//android.widget.EditText[starts-with(@hint, "Meeting Point")]") still not displayed after 10000ms
+    at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+    at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-create-experience.spec.ts:34:5)
+[0-3] RETRYING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-create-experience.spec.ts
+[0-3] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-create-experience.spec.ts
+[0-3] [DATA] Localite email: autolocalite+531554@yopmail.com
+[0-3] [DATA] Experience title: Mobile-Automation Experience - 60586
+[0-3] [STEP] Log in as localite
+[0-3] [STEP] Fill in the Create Experience form
+[0-3] 2026-12-04T22:45:45.210Z WARN webdriver: Request encountered a stale element - terminating request
+[0-3] 2026-12-04T22:45:45.419Z WARN webdriver: Request encountered a stale element - terminating request
+[0-3] [STEP] Recheck Know Before You Go and tap Price
+[0-3] [STEP] Publish the experience
+[0-3] [STEP] Verify the experience on the Profile
+[0-3] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-create-experience.spec.ts (1 retries)
+[0-4] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-create-gallery.spec.ts
+[0-4] [DATA] Localite email: autolocalite+531554@yopmail.com
+[0-4] [DATA] Gallery title: Mobile-Gallery 319393
+[0-4] [STEP] Log in as localite
+[0-4] [STEP] Fill in the Create Gallery form
+[0-4] 2026-12-04T22:48:15.384Z WARN webdriver: Request encountered a stale element - terminating request
+[0-4] 2026-12-04T22:48:15.616Z WARN webdriver: Request encountered a stale element - terminating request
+[0-4] [STEP] Save the gallery
+[0-4] [STEP] Verify the gallery on the Profile
+[0-4] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-create-gallery.spec.ts
+[0-5] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-edit-profile.spec.ts
+[0-5] [DATA] Localite email: autolocalite+531554@yopmail.com
+[0-5] [DATA] New localite name: Phuong Autoabxisx
+[0-5] [STEP] Log in as localite
+[0-5] [STEP] Edit name, bio, and experiences
+[0-5] [FAILED] Edit name, bio, and experiences: The Bio field is not shown on Edit Profile. If the screenshot shows a red box under "Pronouns(optional)", the app's Pronouns dropdown crashed (dropdown_button2: "There should be exactly one item with [DropdownButton]'s value") and hides the rest of the form. element ("//android.widget.EditText[@text="Born and raised local guide who loves sharing hidden gems, food spots, and history with travelers."]") still not displayed after 5000ms
+[0-5] Error in "mobile-edit-profile.mobile PRF-002 | Localite edits name, bio, and hosted experiences"
+Error: Step "Edit name, bio, and experiences" failed: The Bio field is not shown on Edit Profile. If the screenshot shows a red box under "Pronouns(optional)", the app's Pronouns dropdown crashed (dropdown_button2: "There should be exactly one item with [DropdownButton]'s value") and hides the rest of the form. element ("//android.widget.EditText[@text="Born and raised local guide who loves sharing hidden gems, food spots, and history with travelers."]") still not displayed after 5000ms
+    at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+    at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-edit-profile.spec.ts:31:5)
+[0-5] RETRYING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-edit-profile.spec.ts
+[0-5] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-edit-profile.spec.ts
+[0-5] [DATA] Localite email: autolocalite+531554@yopmail.com
+[0-5] [DATA] New localite name: Phuong Autolvejrv
+[0-5] [STEP] Log in as localite
+[0-5] [STEP] Edit name, bio, and experiences
+[0-5] [FAILED] Edit name, bio, and experiences: The Bio field is not shown on Edit Profile. If the screenshot shows a red box under "Pronouns(optional)", the app's Pronouns dropdown crashed (dropdown_button2: "There should be exactly one item with [DropdownButton]'s value") and hides the rest of the form. element ("//android.widget.EditText[@text="Born and raised local guide who loves sharing hidden gems, food spots, and history with travelers."]") still not displayed after 5000ms
+[0-5] Error in "mobile-edit-profile.mobile PRF-002 | Localite edits name, bio, and hosted experiences"
+Error: Step "Edit name, bio, and experiences" failed: The Bio field is not shown on Edit Profile. If the screenshot shows a red box under "Pronouns(optional)", the app's Pronouns dropdown crashed (dropdown_button2: "There should be exactly one item with [DropdownButton]'s value") and hides the rest of the form. element ("//android.widget.EditText[@text="Born and raised local guide who loves sharing hidden gems, food spots, and history with travelers."]") still not displayed after 5000ms
+    at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+    at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-edit-profile.spec.ts:31:5)
+[0-5] FAILED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-edit-profile.spec.ts (1 retries)
+[0-6] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-preview-profile.spec.ts
+[0-6] [DATA] Localite email: autolocalite+531554@yopmail.com
+[0-6] [STEP] Log in as localite
+[0-6] [STEP] Open Preview Profile
+[0-6] [STEP] Verify profile details on the preview
+[0-6] [STEP] Verify the created gallery and experience
+[0-6] [STEP] Go back to the Profile
+[0-6] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-preview-profile.spec.ts
+[0-7] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-share-profile.spec.ts
+[0-7] [DATA] Localite email: autolocalite+531554@yopmail.com
+[0-7] [STEP] Log in as localite
+[0-7] [STEP] Open the share sheet
+[0-7] [DATA] Shared link: https://imerzn.com/local-guides/auto-mobile-anl
+[0-7] [STEP] Close the share sheet
+[0-7] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-share-profile.spec.ts
+[0-8] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-left-menu.spec.ts
+[0-8] [DATA] Localite email: autolocalite+531554@yopmail.com
+[0-8] [STEP] Log in as localite
+[0-8] [STEP] Sync Calendar shows the Choose Calendar dialog
+[0-8] [STEP] Experiences shows the Experiences screen
+[0-8] [STEP] Localites shows the Localites screen
+[0-8] [STEP] Referral Program shows the Referral Program screen
+[0-8] [STEP] Premium Placement opens the web page
+[0-8] [STEP] Affiliate Partner opens the web page
+[0-8] [STEP] Payouts shows the Payouts dialog
+[0-8] [STEP] About Us shows the About Us screen
+[0-8] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-left-menu.spec.ts
+[0-9] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-localite-settings.spec.ts
+[0-9] [DATA] Localite email: autolocalite+531554@yopmail.com
+[0-9] [STEP] Log in as localite
+[0-9] [INFO] The app is not in front (com.android.chrome); reopening it.
+[0-9] [INFO] The app is not in front (com.android.chrome); reopening it.
+[0-9] 2026-12-04T22:53:09.041Z WARN webdriver: WebDriverError: Timed out after 10034ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-9] 2026-12-04T22:53:23.319Z ERROR webdriver: WebDriverError: Timed out after 14263ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-9] 2026-12-04T22:53:33.846Z WARN webdriver: WebDriverError: Timed out after 10502ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-9] 2026-12-04T22:53:44.374Z ERROR webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-9] [INFO] The app is not in front (com.android.chrome); reopening it.
+[0-9] [STEP] Change password
+[0-9] [INFO] App message after Update Password: Your password has been updated successfully
+[0-9] [STEP] Log in with the new password
+[0-9] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-localite-settings.spec.ts
+[0-10] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-referral-program.spec.ts
+[0-10] [DATA] Referrer: phuonglocalite15@yopmail.com, referee: phuongReferee1@yopmail.com, traveler: travelerReferal@yopmail.com
+[0-10] [STEP] Referrer: check Referral History
+[0-10] [DATA] Referral History before: Referral % 25%, Total Earned $388, Withdrawable $224, Status Active, Withdraw button shown
+[0-10] [STEP] Referee: check a completable booking in Transactions
+[0-10] 2026-12-04T22:55:14.965Z WARN webdriver: WebDriverError: Timed out after 10045ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-10] 2026-12-04T22:55:30.017Z ERROR webdriver: WebDriverError: Timed out after 15040ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-10] 2026-12-04T22:55:40.532Z WARN webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-10] 2026-12-04T22:55:51.046Z ERROR webdriver: WebDriverError: Timed out after 10502ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-10] 2026-12-04T22:56:01.572Z WARN webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-10] 2026-12-04T22:56:12.101Z ERROR webdriver: WebDriverError: Timed out after 10502ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-10] [INFO] The app is not in front (com.android.chrome); reopening it.
+[0-10] [SKIPPED] No paid On Going booking could be completed yet ("Complete Booking" appears only after the booking's start time), so the referral earning and withdraw checks were skipped this run.
+[0-10] [STEP] Referee: complete the booking
+[0-10] [STEP] Referrer: verify the new Withdrawable and Total Earned
+[0-10] [STEP] Referrer: withdraw the earnings
+[0-10] [STEP] Traveler: open "Experience For Referral"
+[0-10] 2026-12-04T22:56:45.087Z WARN webdriver: Request encountered a stale element - terminating request
+[0-10] 2026-12-04T22:56:45.164Z WARN webdriver: Request encountered a stale element - terminating request
+[0-10] [FAILED] Traveler: open "Experience For Referral": element ("//*[starts-with(@content-desc, "Experience For Referral
+[0-10] ")]") still not displayed after 5000ms
+[0-10] Error in "mobile-referral-program.mobile REF-001 | Referral program: referrer earns Referral % of the commission and withdraws it"
+Error: Step "Traveler: open "Experience For Referral"" failed: element ("//*[starts-with(@content-desc, "Experience For Referral
+")]") still not displayed after 5000ms
+    at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+    at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-referral-program.spec.ts:150:5)
+[0-10] RETRYING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-referral-program.spec.ts
+[0-10] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-referral-program.spec.ts
+[0-10] [DATA] Referrer: phuonglocalite15@yopmail.com, referee: phuongReferee1@yopmail.com, traveler: travelerReferal@yopmail.com
+[0-10] [STEP] Referrer: check Referral History
+[0-10] 2026-12-04T22:58:49.270Z WARN webdriver: WebDriverError: Timed out after 10033ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-10] 2026-12-04T22:59:04.315Z ERROR webdriver: WebDriverError: Timed out after 15030ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-10] 2026-12-04T22:59:14.830Z WARN webdriver: WebDriverError: Timed out after 10502ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-10] 2026-12-04T22:59:25.344Z ERROR webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-10] 2026-12-04T22:59:36.177Z WARN webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-10] 2026-12-04T22:59:46.704Z ERROR webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-10] [INFO] The app is not in front (com.android.chrome); reopening it.
+[0-10] [DATA] Referral History before: Referral % 25%, Total Earned $388, Withdrawable $224, Status Active, Withdraw button shown
+[0-10] [STEP] Referee: check a completable booking in Transactions
+[0-10] [SKIPPED] No paid On Going booking could be completed yet ("Complete Booking" appears only after the booking's start time), so the referral earning and withdraw checks were skipped this run.
+[0-10] [STEP] Referee: complete the booking
+[0-10] [STEP] Referrer: verify the new Withdrawable and Total Earned
+[0-10] [STEP] Referrer: withdraw the earnings
+[0-10] [STEP] Traveler: open "Experience For Referral"
+[0-10] 2026-12-04T23:00:50.814Z WARN webdriver: WebDriverError: Timed out after 10040ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-10] 2026-12-04T23:01:05.857Z ERROR webdriver: WebDriverError: Timed out after 15032ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-10] 2026-12-04T23:01:16.370Z WARN webdriver: WebDriverError: Timed out after 10502ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-10] 2026-12-04T23:01:26.882Z ERROR webdriver: WebDriverError: Timed out after 10502ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-10] 2026-12-04T23:01:37.409Z WARN webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-10] 2026-12-04T23:01:47.933Z ERROR webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-10] [INFO] The app is not in front (com.android.chrome); reopening it.
+[0-10] 2026-12-04T23:01:58.969Z WARN webdriver: Request encountered a stale element - terminating request
+[0-10] 2026-12-04T23:01:59.086Z WARN webdriver: Request encountered a stale element - terminating request
+[0-10] [FAILED] Traveler: open "Experience For Referral": element ("//*[starts-with(@content-desc, "Experience For Referral
+[0-10] ")]") still not displayed after 5000ms
+[0-10] Error in "mobile-referral-program.mobile REF-001 | Referral program: referrer earns Referral % of the commission and withdraws it"
+Error: Step "Traveler: open "Experience For Referral"" failed: element ("//*[starts-with(@content-desc, "Experience For Referral
+")]") still not displayed after 5000ms
+    at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+    at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-referral-program.spec.ts:150:5)
+[0-10] FAILED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-referral-program.spec.ts (1 retries)
+[0-11] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/traveler/mobile-stories.spec.ts
+[0-11] [DATA] Traveler email: autotraveler+164789@yopmail.com
+[0-11] [DATA] Story title: Mobile-My Story 841795
+[0-11] [STEP] Log in as traveler
+[0-11] [STEP] Fill in the story
+[0-11] 2026-12-04T23:04:08.796Z WARN webdriver: Request encountered a stale element - terminating request
+[0-11] 2026-12-04T23:04:09.218Z WARN webdriver: Request encountered a stale element - terminating request
+[0-11] [STEP] Submit the story
+[0-11] [STEP] Open Stories
+[0-11] [STEP] Verify the story in My Stories
+[0-11] 2026-12-04T23:04:32.362Z WARN webdriver: Request encountered a stale element - terminating request
+[0-11] [STEP] Verify the story in public Stories
+[0-11] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/traveler/mobile-stories.spec.ts
+[0-12] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/traveler/mobile-edit-profile.spec.ts
+[0-12] [DATA] Traveler email: autotraveler+164789@yopmail.com
+[0-12] [STEP] Log in as traveler
+[0-12] 2026-12-04T23:04:49.727Z WARN webdriver: WebDriverError: Timed out after 10026ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-12] 2026-12-04T23:04:59.769Z ERROR webdriver: WebDriverError: Timed out after 10027ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-12] 2026-12-04T23:05:09.808Z WARN webdriver: WebDriverError: Timed out after 10023ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-12] 2026-12-04T23:05:19.844Z ERROR webdriver: WebDriverError: Timed out after 10024ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-12] 2026-12-04T23:05:30.161Z WARN webdriver: WebDriverError: Timed out after 10025ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-12] 2026-12-04T23:05:40.207Z ERROR webdriver: WebDriverError: Timed out after 10023ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-12] [INFO] The app is not in front (com.android.chrome); reopening it.
+[0-12] 2026-12-04T23:05:51.707Z WARN webdriver: Request encountered a stale element - terminating request
+[0-12] 2026-12-04T23:05:51.854Z WARN webdriver: Request encountered a stale element - terminating request
+[0-12] [STEP] Edit name and phone
+[0-12] [FAILED] Edit name and phone: Expect $(`(//android.widget.EditText)[3]`) to have text
+[0-12] 
+[0-12] Expected: "2015550123"
+[0-12] Received: "614786576720155"
+[0-12] Error in "mobile-traveler-edit-profile.mobile SET-001 | Traveler edits name and phone on Edit Profile"
+Error: Step "Edit name and phone" failed: Expect $(`(//android.widget.EditText)[3]`) to have text
+
+Expected: "2015550123"
+Received: "614786576720155"
+    at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+    at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/traveler/mobile-edit-profile.spec.ts:30:5)
+[0-12] RETRYING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/traveler/mobile-edit-profile.spec.ts
+[0-12] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/traveler/mobile-edit-profile.spec.ts
+[0-12] [DATA] Traveler email: autotraveler+164789@yopmail.com
+[0-12] [STEP] Log in as traveler
+[0-12] 2026-12-04T23:06:47.285Z WARN webdriver: WebDriverError: Timed out after 10032ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-12] 2026-12-04T23:07:02.084Z ERROR webdriver: WebDriverError: Timed out after 14781ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-12] 2026-12-04T23:07:12.600Z WARN webdriver: WebDriverError: Timed out after 10502ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-12] 2026-12-04T23:07:23.115Z ERROR webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-12] 2026-12-04T23:07:33.921Z WARN webdriver: WebDriverError: Timed out after 10502ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-12] 2026-12-04T23:07:44.449Z ERROR webdriver: WebDriverError: Timed out after 10503ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-12] [INFO] The app is not in front (com.android.chrome); reopening it.
+[0-12] 2026-12-04T23:07:55.926Z WARN webdriver: Request encountered a stale element - terminating request
+[0-12] 2026-12-04T23:07:56.017Z WARN webdriver: Request encountered a stale element - terminating request
+[0-12] [STEP] Edit name and phone
+[0-12] [STEP] Verify the saved details
+[0-12] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/traveler/mobile-edit-profile.spec.ts (1 retries)
+[0-13] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/traveler/mobile-wishlist.spec.ts
+[0-13] [DATA] Traveler email: autotraveler+164789@yopmail.com
+[0-13] [DATA] Wishlist name: Mobile-Wishlist 296739
+[0-13] [STEP] Log in as traveler
+[0-13] 2026-12-04T23:08:29.516Z WARN webdriver: Request encountered a stale element - terminating request
+[0-13] 2026-12-04T23:08:29.614Z WARN webdriver: Request encountered a stale element - terminating request
+[0-13] [STEP] Create a wishlist
+[0-13] [STEP] Open Experiences
+[0-13] [DATA] Experience: Mobile-Automation Experience - 60586
+[0-13] [STEP] Save the experience to the wishlist
+[0-13] [STEP] Verify the experience in the wishlist
+[0-13] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/traveler/mobile-wishlist.spec.ts
+[0-14] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-01-experience-booking.spec.ts
+[0-14] [DATA] Traveler email: autotraveler+164789@yopmail.com
+[0-14] [DATA] Experience: Mobile-Automation Experience - 60586
+[0-14] [STEP] Log in as traveler
+[0-14] 2026-12-04T23:09:06.851Z WARN webdriver: Request encountered a stale element - terminating request
+[0-14] 2026-12-04T23:09:06.910Z WARN webdriver: Request encountered a stale element - terminating request
+[0-14] [STEP] Paid booking: open the experience and fill in the booking
+[0-14] [FAILED] Paid booking: open the experience and fill in the booking: element ("//android.widget.Button[@content-desc="Book Experience"]") still not displayed after 60000ms
+[0-14] Error in "mobile-flow-booking.mobile BKG-001 | Traveler books the created experience: 2 paid and 2 pending"
+Error: Step "Paid booking: open the experience and fill in the booking" failed: element ("//android.widget.Button[@content-desc="Book Experience"]") still not displayed after 60000ms
+    at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+    at async bookOnce (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-01-experience-booking.spec.ts:62:7)
+    at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-01-experience-booking.spec.ts:126:5)
+[0-14] RETRYING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-01-experience-booking.spec.ts
+[0-14] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-01-experience-booking.spec.ts
+[0-14] [DATA] Traveler email: autotraveler+164789@yopmail.com
+[0-14] [DATA] Experience: Mobile-Automation Experience - 60586
+[0-14] [STEP] Log in as traveler
+[0-14] 2026-12-04T23:10:25.641Z WARN webdriver: WebDriverError: Timed out after 10039ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-14] 2026-12-04T23:10:40.693Z ERROR webdriver: WebDriverError: Timed out after 15036ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-14] 2026-12-04T23:10:51.210Z WARN webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-14] 2026-12-04T23:11:01.725Z ERROR webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-14] 2026-12-04T23:11:12.542Z WARN webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-14] 2026-12-04T23:11:23.068Z ERROR webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-14] [INFO] The app is not in front (com.android.chrome); reopening it.
+[0-14] 2026-12-04T23:11:35.290Z WARN webdriver: Request encountered a stale element - terminating request
+[0-14] 2026-12-04T23:11:35.425Z WARN webdriver: Request encountered a stale element - terminating request
+[0-14] [STEP] Paid booking: open the experience and fill in the booking
+[0-14] [DATA] Paid booking: 12-05-2026 9:00 AM, 4 people
+[0-14] [STEP] Paid booking: Book and verify the Payment prices
+[0-14] [STEP] Paid booking: pay with card
+[0-14] [STEP] Paid booking: find the booking in Bookings
+[0-14] 2026-12-04T23:12:45.116Z WARN webdriver: Request encountered a stale element - terminating request
+[0-14] 2026-12-04T23:12:45.183Z WARN webdriver: Request encountered a stale element - terminating request
+[0-14] [DATA] Paid booking: Booking ID 4522, status "On Going"
+[0-14] [STEP] Pending booking: open the experience and fill in the booking
+[0-14] [DATA] Pending booking: 12-06-2026 9:00 AM, 3 people
+[0-14] [STEP] Pending booking: Book and verify the Payment prices
+[0-14] [STEP] Pending booking: cancel Payment (booking stays pending)
+[0-14] [STEP] Pending booking: find the booking in Bookings
+[0-14] [DATA] Pending booking: Booking ID 4523, status "Pending"
+[0-14] [STEP] Paid booking 2: open the experience and fill in the booking
+[0-14] 2026-12-04T23:13:30.406Z WARN webdriver: Request encountered a stale element - terminating request
+[0-14] [DATA] Paid booking 2: 12-07-2026 9:00 AM, 2 people
+[0-14] [STEP] Paid booking 2: Book and verify the Payment prices
+[0-14] [STEP] Paid booking 2: pay with card
+[0-14] [STEP] Paid booking 2: find the booking in Bookings
+[0-14] [DATA] Paid booking 2: Booking ID 4524, status "On Going"
+[0-14] [STEP] Pending booking 2: open the experience and fill in the booking
+[0-14] [DATA] Pending booking 2: 12-08-2026 9:00 AM, 2 people
+[0-14] [STEP] Pending booking 2: Book and verify the Payment prices
+[0-14] [STEP] Pending booking 2: cancel Payment (booking stays pending)
+[0-14] [STEP] Pending booking 2: find the booking in Bookings
+[0-14] [DATA] Pending booking 2: Booking ID 4525, status "Pending"
+[0-14] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-01-experience-booking.spec.ts (1 retries)
+[0-15] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-02-traveler-bookings-after-bookings.spec.ts
+[0-15] [DATA] Traveler email: autotraveler+164789@yopmail.com
+[0-15] [DATA] Paid: 4522, 4524; pending: 4523, 4525
+[0-15] [STEP] Log in as traveler
+[0-15] 2026-12-04T23:15:26.303Z WARN webdriver: Request encountered a stale element - terminating request
+[0-15] 2026-12-04T23:15:26.405Z WARN webdriver: Request encountered a stale element - terminating request
+[0-15] [STEP] Verify all bookings in Bookings
+[0-15] [STEP] Verify the On Going booking Details
+[0-15] 2026-12-04T23:16:05.264Z WARN webdriver: Request encountered a stale element - terminating request
+[0-15] 2026-12-04T23:16:05.333Z WARN webdriver: Request encountered a stale element - terminating request
+[0-15] [STEP] Verify the transactions
+[0-15] [DATA] Transaction amounts: 183.6, 91.8
+[0-15] [STEP] Verify the payments in View
+[0-15] 2026-12-04T23:16:13.968Z WARN webdriver: Request encountered a stale element - terminating request
+[0-15] 2026-12-04T23:16:14.033Z WARN webdriver: Request encountered a stale element - terminating request
+[0-15] [STEP] Verify the charged amounts match the Payment dialog
+[0-15] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-02-traveler-bookings-after-bookings.spec.ts
+[0-16] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-03-localite-bookings-after-bookings.spec.ts
+[0-16] [DATA] Localite email: autolocalite+531554@yopmail.com
+[0-16] [DATA] Traveler: Traveler Automation
+[0-16] [STEP] Log in as localite
+[0-16] [STEP] Verify all bookings in Bookings
+[0-16] 2026-12-04T23:16:38.265Z WARN webdriver: Request encountered a stale element - terminating request
+[0-16] 2026-12-04T23:17:09.897Z WARN webdriver: Request encountered a stale element - terminating request
+[0-16] 2026-12-04T23:17:09.942Z WARN webdriver: Request encountered a stale element - terminating request
+[0-16] 2026-12-04T23:17:16.673Z WARN webdriver: Request encountered a stale element - terminating request
+[0-16] 2026-12-04T23:17:16.844Z WARN webdriver: Request encountered a stale element - terminating request
+[0-16] 2026-12-04T23:17:23.345Z WARN webdriver: Request encountered a stale element - terminating request
+[0-16] 2026-12-04T23:17:54.903Z WARN webdriver: Request encountered a stale element - terminating request
+[0-16] 2026-12-04T23:17:54.957Z WARN webdriver: Request encountered a stale element - terminating request
+[0-16] 2026-12-04T23:18:01.069Z WARN webdriver: Request encountered a stale element - terminating request
+[0-16] 2026-12-04T23:18:01.136Z WARN webdriver: Request encountered a stale element - terminating request
+[0-16] [STEP] Verify the transactions
+[0-16] [DATA] Booking 4522: $183.60
+[0-16] [DATA] Booking 4524: $91.80
+[0-16] [STEP] Verify the earnings in View
+[0-16] [DATA] Booking 4522: Commission 16% = $28.80, Localite Earnings = $151.20
+[0-16] 2026-12-04T23:18:06.787Z WARN webdriver: Request encountered a stale element - terminating request
+[0-16] 2026-12-04T23:18:06.897Z WARN webdriver: Request encountered a stale element - terminating request
+[0-16] [DATA] Booking 4524: Commission 16% = $14.40, Localite Earnings = $75.60
+[0-16] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-03-localite-bookings-after-bookings.spec.ts
+[0-17] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-04-traveler-cancel-booking.spec.ts
+[0-17] [DATA] Traveler email: autotraveler+164789@yopmail.com
+[0-17] [DATA] Cancel: 4524 (On Going), 4525 (pending)
+[0-17] [STEP] Log in as traveler and open Bookings
+[0-17] 2026-12-04T23:18:23.943Z WARN webdriver: Request encountered a stale element - terminating request
+[0-17] 2026-12-04T23:18:24.143Z WARN webdriver: Request encountered a stale element - terminating request
+[0-17] [STEP] Cancel the On Going booking
+[0-17] [STEP] Cancel the pending booking
+[0-17] [STEP] Verify both bookings are cancelled for the localite
+[0-17] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-04-traveler-cancel-booking.spec.ts
+[0-18] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-05-localite-cancel-booking.spec.ts
+[0-18] [DATA] Localite email: autolocalite+531554@yopmail.com
+[0-18] [DATA] Cancel: 4522 (On Going), 4523 (pending)
+[0-18] [STEP] Log in as localite and open Bookings
+[0-18] [INFO] The app is not in front (com.android.chrome); reopening it.
+[0-18] [INFO] The app is not in front (com.android.chrome); reopening it.
+[0-18] 2026-12-04T23:20:20.435Z WARN webdriver: WebDriverError: Timed out after 10040ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-18] 2026-12-04T23:20:34.962Z ERROR webdriver: WebDriverError: Timed out after 14513ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-18] 2026-12-04T23:20:45.489Z WARN webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-18] 2026-12-04T23:20:56.016Z ERROR webdriver: WebDriverError: Timed out after 10502ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-18] [INFO] The app is not in front (com.android.chrome); reopening it.
+[0-18] [STEP] Cancel the On Going booking
+[0-18] [STEP] Cancel the pending booking
+[0-18] [FAILED] Cancel the pending booking: element ("//android.widget.EditText[starts-with(@hint, "Please write your reason here")]") still displayed after 60000ms
+[0-18] Error in "mobile-flow-localite-cancel.mobile LCN-001 | Localite cancels an On Going and a pending booking; the traveler sees them cancelled"
+Error: Step "Cancel the pending booking" failed: element ("//android.widget.EditText[starts-with(@hint, "Please write your reason here")]") still displayed after 60000ms
+    at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+    at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-05-localite-cancel-booking.spec.ts:49:5)
+[0-18] RETRYING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-05-localite-cancel-booking.spec.ts
+[0-18] RUNNING in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-05-localite-cancel-booking.spec.ts
+[0-18] [DATA] Localite email: autolocalite+531554@yopmail.com
+[0-18] [DATA] Cancel: 4522 (On Going), 4523 (pending)
+[0-18] [STEP] Log in as localite and open Bookings
+[0-18] [STEP] Cancel the On Going booking
+[0-18] [INFO] Booking 4522 was already cancelled.
+[0-18] [STEP] Cancel the pending booking
+[0-18] [STEP] Verify both bookings are cancelled for the traveler
+[0-18] 2026-12-04T23:24:22.089Z WARN webdriver: WebDriverError: Timed out after 10029ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-18] 2026-12-04T23:24:37.128Z ERROR webdriver: WebDriverError: Timed out after 15029ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-18] 2026-12-04T23:24:47.639Z WARN webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-18] 2026-12-04T23:24:58.150Z ERROR webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work when running "elements" with method "POST"
+[0-18] 2026-12-04T23:25:08.670Z WARN webdriver: WebDriverError: Timed out after 10501ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-18] 2026-12-04T23:25:19.189Z ERROR webdriver: WebDriverError: Timed out after 10502ms waiting for the root AccessibilityNodeInfo in the active window. Make sure the active window is not constantly hogging the main UI thread (e.g. the application is being idle long enough), so the accessibility manager could do its work. Try changing the 'enforceXPath1' driver setting to 'true' in order to workaround the problem. when running "elements" with method "POST"
+[0-18] [INFO] The app is not in front (com.android.chrome); reopening it.
+[0-18] 2026-12-04T23:25:30.774Z WARN webdriver: Request encountered a stale element - terminating request
+[0-18] 2026-12-04T23:25:30.864Z WARN webdriver: Request encountered a stale element - terminating request
+[0-18] PASSED in Android on Android - file:///home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-05-localite-cancel-booking.spec.ts (1 retries)
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: 2d24ddbd-14af-4c40-90e2-f37b9a043110
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » tests/auth/mobile-login.spec.ts
+[app-debug.apk Android #0-0] mobile-login
+[app-debug.apk Android #0-0]    ✓ mobile AUTH-001 | Login fails with an unregistered email
+[app-debug.apk Android #0-0]    ✖ mobile AUTH-002 | Registered user can access the Profile screen
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 1 passing (1m 28.4s)
+[app-debug.apk Android #0-0] 1 failing
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 1) mobile-login mobile AUTH-002 | Registered user can access the Profile screen
+[app-debug.apk Android #0-0] Step "Verify the Profile screen" failed: element ("~Profile") still not displayed after 60000ms
+[app-debug.apk Android #0-0] Error: Step "Verify the Profile screen" failed: element ("~Profile") still not displayed after 60000ms
+[app-debug.apk Android #0-0]     at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/auth/mobile-login.spec.ts:51:5)
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: 9af50539-dc0a-4f20-ab45-74314e1e3df3
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » tests/auth/mobile-login.spec.ts
+[app-debug.apk Android #0-0] mobile-login
+[app-debug.apk Android #0-0]    ✓ mobile AUTH-001 | Login fails with an unregistered email
+[app-debug.apk Android #0-0]    ✓ mobile AUTH-002 | Registered user can access the Profile screen
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 2 passing (21.4s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-1] Running: app-debug.apk on Android
+[app-debug.apk Android #0-1] Session ID: e65d8cf1-8557-41e3-8516-cacb6d7bf238
+[app-debug.apk Android #0-1]
+[app-debug.apk Android #0-1] » tests/auth/mobile-traveler-signup.spec.ts
+[app-debug.apk Android #0-1] mobile-traveler-signup
+[app-debug.apk Android #0-1]    ✓ mobile AUTH-003 | Traveler can complete the signup process
+[app-debug.apk Android #0-1]
+[app-debug.apk Android #0-1] 1 passing (45.8s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-2] Running: app-debug.apk on Android
+[app-debug.apk Android #0-2] Session ID: 1a9a8518-7ece-4359-abd7-7a2597844235
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2] » tests/auth/mobile-localite-signup-and-verify.spec.ts
+[app-debug.apk Android #0-2] mobile-localite-signup-and-verify
+[app-debug.apk Android #0-2]    ✓ mobile LOC-001 | New localite signs up and is verified by an admin
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2] 1 passing (54.6s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-3] Running: app-debug.apk on Android
+[app-debug.apk Android #0-3] Session ID: 4d6f2e89-9c28-4187-900e-b2b46b01155a
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3] » tests/localite/mobile-create-experience.spec.ts
+[app-debug.apk Android #0-3] mobile-create-experience
+[app-debug.apk Android #0-3]    ✖ mobile EXP-002 | Localite creates and publishes an experience
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3] 1 failing (2m 9s)
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3] 1) mobile-create-experience mobile EXP-002 | Localite creates and publishes an experience
+[app-debug.apk Android #0-3] Step "Fill in the Create Experience form" failed: element ("//android.widget.EditText[starts-with(@hint, "Meeting Point")]") still not displayed after 10000ms
+[app-debug.apk Android #0-3] Error: Step "Fill in the Create Experience form" failed: element ("//android.widget.EditText[starts-with(@hint, "Meeting Point")]") still not displayed after 10000ms
+[app-debug.apk Android #0-3]     at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+[app-debug.apk Android #0-3]     at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-create-experience.spec.ts:34:5)
+------------------------------------------------------------------
+[app-debug.apk Android #0-3] Running: app-debug.apk on Android
+[app-debug.apk Android #0-3] Session ID: a9f43974-3978-4d5c-b553-4a2722137ae3
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3] » tests/localite/mobile-create-experience.spec.ts
+[app-debug.apk Android #0-3] mobile-create-experience
+[app-debug.apk Android #0-3]    ✓ mobile EXP-002 | Localite creates and publishes an experience
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3] 1 passing (2m 26.5s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-4] Running: app-debug.apk on Android
+[app-debug.apk Android #0-4] Session ID: 6a99593c-4915-40c9-9fb4-d6cb8d61e4bc
+[app-debug.apk Android #0-4]
+[app-debug.apk Android #0-4] » tests/localite/mobile-create-gallery.spec.ts
+[app-debug.apk Android #0-4] mobile-create-gallery
+[app-debug.apk Android #0-4]    ✓ mobile GAL-001 | Localite creates a gallery and it appears on the profile
+[app-debug.apk Android #0-4]
+[app-debug.apk Android #0-4] 1 passing (41.2s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-5] Running: app-debug.apk on Android
+[app-debug.apk Android #0-5] Session ID: 2c5fa519-28a1-44b1-818a-4c90e0a823c4
+[app-debug.apk Android #0-5]
+[app-debug.apk Android #0-5] » tests/localite/mobile-edit-profile.spec.ts
+[app-debug.apk Android #0-5] mobile-edit-profile
+[app-debug.apk Android #0-5]    ✖ mobile PRF-002 | Localite edits name, bio, and hosted experiences
+[app-debug.apk Android #0-5]
+[app-debug.apk Android #0-5] 1 failing (1m 4.2s)
+[app-debug.apk Android #0-5]
+[app-debug.apk Android #0-5] 1) mobile-edit-profile mobile PRF-002 | Localite edits name, bio, and hosted experiences
+[app-debug.apk Android #0-5] Step "Edit name, bio, and experiences" failed: The Bio field is not shown on Edit Profile. If the screenshot shows a red box under "Pronouns(optional)", the app's Pronouns dropdown crashed (dropdown_button2: "There should be exactly one item with [DropdownButton]'s value") and hides the rest of the form. element ("//android.widget.EditText[@text="Born and raised local guide who loves sharing hidden gems, food spots, and history with travelers."]") still not displayed after 5000ms
+[app-debug.apk Android #0-5] Error: Step "Edit name, bio, and experiences" failed: The Bio field is not shown on Edit Profile. If the screenshot shows a red box under "Pronouns(optional)", the app's Pronouns dropdown crashed (dropdown_button2: "There should be exactly one item with [DropdownButton]'s value") and hides the rest of the form. element ("//android.widget.EditText[@text="Born and raised local guide who loves sharing hidden gems, food spots, and history with travelers."]") still not displayed after 5000ms
+[app-debug.apk Android #0-5]     at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+[app-debug.apk Android #0-5]     at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-edit-profile.spec.ts:31:5)
+------------------------------------------------------------------
+[app-debug.apk Android #0-5] Running: app-debug.apk on Android
+[app-debug.apk Android #0-5] Session ID: fbe4b6dd-eb8c-4570-8dba-6fc93e48052f
+[app-debug.apk Android #0-5]
+[app-debug.apk Android #0-5] » tests/localite/mobile-edit-profile.spec.ts
+[app-debug.apk Android #0-5] mobile-edit-profile
+[app-debug.apk Android #0-5]    ✖ mobile PRF-002 | Localite edits name, bio, and hosted experiences
+[app-debug.apk Android #0-5]
+[app-debug.apk Android #0-5] 1 failing (1m 2.9s)
+[app-debug.apk Android #0-5]
+[app-debug.apk Android #0-5] 1) mobile-edit-profile mobile PRF-002 | Localite edits name, bio, and hosted experiences
+[app-debug.apk Android #0-5] Step "Edit name, bio, and experiences" failed: The Bio field is not shown on Edit Profile. If the screenshot shows a red box under "Pronouns(optional)", the app's Pronouns dropdown crashed (dropdown_button2: "There should be exactly one item with [DropdownButton]'s value") and hides the rest of the form. element ("//android.widget.EditText[@text="Born and raised local guide who loves sharing hidden gems, food spots, and history with travelers."]") still not displayed after 5000ms
+[app-debug.apk Android #0-5] Error: Step "Edit name, bio, and experiences" failed: The Bio field is not shown on Edit Profile. If the screenshot shows a red box under "Pronouns(optional)", the app's Pronouns dropdown crashed (dropdown_button2: "There should be exactly one item with [DropdownButton]'s value") and hides the rest of the form. element ("//android.widget.EditText[@text="Born and raised local guide who loves sharing hidden gems, food spots, and history with travelers."]") still not displayed after 5000ms
+[app-debug.apk Android #0-5]     at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+[app-debug.apk Android #0-5]     at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-edit-profile.spec.ts:31:5)
+------------------------------------------------------------------
+[app-debug.apk Android #0-6] Running: app-debug.apk on Android
+[app-debug.apk Android #0-6] Session ID: b5732775-dda0-41e3-a97f-8277648a1f98
+[app-debug.apk Android #0-6]
+[app-debug.apk Android #0-6] » tests/localite/mobile-preview-profile.spec.ts
+[app-debug.apk Android #0-6] mobile-preview-profile
+[app-debug.apk Android #0-6]    ✓ mobile PRF-001 | Localite previews the profile and goes back
+[app-debug.apk Android #0-6]
+[app-debug.apk Android #0-6] 1 passing (34.4s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-7] Running: app-debug.apk on Android
+[app-debug.apk Android #0-7] Session ID: 7ef07c3d-c158-4521-8815-c8562a2cefc4
+[app-debug.apk Android #0-7]
+[app-debug.apk Android #0-7] » tests/localite/mobile-share-profile.spec.ts
+[app-debug.apk Android #0-7] mobile-share-profile
+[app-debug.apk Android #0-7]    ✓ mobile PRF-003 | Localite opens and closes the share sheet from the profile
+[app-debug.apk Android #0-7]
+[app-debug.apk Android #0-7] 1 passing (32.3s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-8] Running: app-debug.apk on Android
+[app-debug.apk Android #0-8] Session ID: c016fd41-cd26-4d8d-811f-cafd409cb8fe
+[app-debug.apk Android #0-8]
+[app-debug.apk Android #0-8] » tests/localite/mobile-left-menu.spec.ts
+[app-debug.apk Android #0-8] mobile-left-menu
+[app-debug.apk Android #0-8]    ✓ mobile MENU-001 | Localite opens each item of the left menu
+[app-debug.apk Android #0-8]
+[app-debug.apk Android #0-8] 1 passing (52.8s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-9] Running: app-debug.apk on Android
+[app-debug.apk Android #0-9] Session ID: 097e55a8-8dc3-4aa8-ad42-e038255fb5d9
+[app-debug.apk Android #0-9]
+[app-debug.apk Android #0-9] » tests/localite/mobile-localite-settings.spec.ts
+[app-debug.apk Android #0-9] mobile-localite-settings
+[app-debug.apk Android #0-9]    ✓ mobile SET-002 | Localite changes the password and logs in with it
+[app-debug.apk Android #0-9]
+[app-debug.apk Android #0-9] 1 passing (1m 35.1s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-10] Running: app-debug.apk on Android
+[app-debug.apk Android #0-10] Session ID: 11740413-7b68-4144-a3b4-f8bbd99bc77c
+[app-debug.apk Android #0-10]
+[app-debug.apk Android #0-10] » tests/localite/mobile-referral-program.spec.ts
+[app-debug.apk Android #0-10] mobile-referral-program
+[app-debug.apk Android #0-10]    ✖ mobile REF-001 | Referral program: referrer earns Referral % of the commission and withdraws it
+[app-debug.apk Android #0-10]
+[app-debug.apk Android #0-10] 1 failing (4m 3.9s)
+[app-debug.apk Android #0-10]
+[app-debug.apk Android #0-10] 1) mobile-referral-program mobile REF-001 | Referral program: referrer earns Referral % of the commission and withdraws it
+[app-debug.apk Android #0-10] Step "Traveler: open "Experience For Referral"" failed: element ("//*[starts-with(@content-desc, "Experience For Referral
+")]") still not displayed after 5000ms
+[app-debug.apk Android #0-10] Error: Step "Traveler: open "Experience For Referral"" failed: element ("//*[starts-with(@content-desc, "Experience For Referral
+[app-debug.apk Android #0-10] ")]") still not displayed after 5000ms
+[app-debug.apk Android #0-10]     at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+[app-debug.apk Android #0-10]     at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-referral-program.spec.ts:150:5)
+------------------------------------------------------------------
+[app-debug.apk Android #0-10] Running: app-debug.apk on Android
+[app-debug.apk Android #0-10] Session ID: e9771092-fa0d-4aa4-ade8-5b19bd67a77a
+[app-debug.apk Android #0-10]
+[app-debug.apk Android #0-10] » tests/localite/mobile-referral-program.spec.ts
+[app-debug.apk Android #0-10] mobile-referral-program
+[app-debug.apk Android #0-10]    ✖ mobile REF-001 | Referral program: referrer earns Referral % of the commission and withdraws it
+[app-debug.apk Android #0-10]
+[app-debug.apk Android #0-10] 1 failing (5m 11.8s)
+[app-debug.apk Android #0-10]
+[app-debug.apk Android #0-10] 1) mobile-referral-program mobile REF-001 | Referral program: referrer earns Referral % of the commission and withdraws it
+[app-debug.apk Android #0-10] Step "Traveler: open "Experience For Referral"" failed: element ("//*[starts-with(@content-desc, "Experience For Referral
+")]") still not displayed after 5000ms
+[app-debug.apk Android #0-10] Error: Step "Traveler: open "Experience For Referral"" failed: element ("//*[starts-with(@content-desc, "Experience For Referral
+[app-debug.apk Android #0-10] ")]") still not displayed after 5000ms
+[app-debug.apk Android #0-10]     at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+[app-debug.apk Android #0-10]     at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/localite/mobile-referral-program.spec.ts:150:5)
+------------------------------------------------------------------
+[app-debug.apk Android #0-11] Running: app-debug.apk on Android
+[app-debug.apk Android #0-11] Session ID: 18b5d4b0-ae23-42bf-9f87-292e53d830f7
+[app-debug.apk Android #0-11]
+[app-debug.apk Android #0-11] » tests/traveler/mobile-stories.spec.ts
+[app-debug.apk Android #0-11] mobile-stories
+[app-debug.apk Android #0-11]    ✓ mobile STR-001 | Traveler shares a story after login and it appears in Stories
+[app-debug.apk Android #0-11]
+[app-debug.apk Android #0-11] 1 passing (42.1s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-12] Running: app-debug.apk on Android
+[app-debug.apk Android #0-12] Session ID: 7aecf576-9c11-4f4d-968e-a043f9d04cd6
+[app-debug.apk Android #0-12]
+[app-debug.apk Android #0-12] » tests/traveler/mobile-edit-profile.spec.ts
+[app-debug.apk Android #0-12] mobile-traveler-edit-profile
+[app-debug.apk Android #0-12]    ✖ mobile SET-001 | Traveler edits name and phone on Edit Profile
+[app-debug.apk Android #0-12]
+[app-debug.apk Android #0-12] 1 failing (1m 54s)
+[app-debug.apk Android #0-12]
+[app-debug.apk Android #0-12] 1) mobile-traveler-edit-profile mobile SET-001 | Traveler edits name and phone on Edit Profile
+[app-debug.apk Android #0-12] Step "Edit name and phone" failed: Expect $(`(//android.widget.EditText)[3]`) to have text
+
+Expected: "2015550123"
+Received: "614786576720155"
+[app-debug.apk Android #0-12] Error: Step "Edit name and phone" failed: Expect $(`(//android.widget.EditText)[3]`) to have text
+[app-debug.apk Android #0-12]
+[app-debug.apk Android #0-12] Expected: "2015550123"
+[app-debug.apk Android #0-12] Received: "614786576720155"
+[app-debug.apk Android #0-12]     at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+[app-debug.apk Android #0-12]     at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/traveler/mobile-edit-profile.spec.ts:30:5)
+------------------------------------------------------------------
+[app-debug.apk Android #0-12] Running: app-debug.apk on Android
+[app-debug.apk Android #0-12] Session ID: a8b1f937-badd-4caa-a8cf-c257f2adf0e5
+[app-debug.apk Android #0-12]
+[app-debug.apk Android #0-12] » tests/traveler/mobile-edit-profile.spec.ts
+[app-debug.apk Android #0-12] mobile-traveler-edit-profile
+[app-debug.apk Android #0-12]    ✓ mobile SET-001 | Traveler edits name and phone on Edit Profile
+[app-debug.apk Android #0-12]
+[app-debug.apk Android #0-12] 1 passing (1m 36.2s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-13] Running: app-debug.apk on Android
+[app-debug.apk Android #0-13] Session ID: de3f1f8a-4308-4e8c-a262-93158c854b78
+[app-debug.apk Android #0-13]
+[app-debug.apk Android #0-13] » tests/traveler/mobile-wishlist.spec.ts
+[app-debug.apk Android #0-13] mobile-wishlist
+[app-debug.apk Android #0-13]    ✓ mobile WSH-001 | Traveler creates a wishlist and saves an experience to it
+[app-debug.apk Android #0-13]
+[app-debug.apk Android #0-13] 1 passing (33.4s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-14] Running: app-debug.apk on Android
+[app-debug.apk Android #0-14] Session ID: b8a0e59c-d48d-4216-a92e-5d15636d3d90
+[app-debug.apk Android #0-14]
+[app-debug.apk Android #0-14] » tests/flows/booking/mobile-01-experience-booking.spec.ts
+[app-debug.apk Android #0-14] mobile-flow-booking
+[app-debug.apk Android #0-14]    ✖ mobile BKG-001 | Traveler books the created experience: 2 paid and 2 pending
+[app-debug.apk Android #0-14]
+[app-debug.apk Android #0-14] 1 failing (1m 17.3s)
+[app-debug.apk Android #0-14]
+[app-debug.apk Android #0-14] 1) mobile-flow-booking mobile BKG-001 | Traveler books the created experience: 2 paid and 2 pending
+[app-debug.apk Android #0-14] Step "Paid booking: open the experience and fill in the booking" failed: element ("//android.widget.Button[@content-desc="Book Experience"]") still not displayed after 60000ms
+[app-debug.apk Android #0-14] Error: Step "Paid booking: open the experience and fill in the booking" failed: element ("//android.widget.Button[@content-desc="Book Experience"]") still not displayed after 60000ms
+[app-debug.apk Android #0-14]     at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+[app-debug.apk Android #0-14]     at async bookOnce (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-01-experience-booking.spec.ts:62:7)
+[app-debug.apk Android #0-14]     at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-01-experience-booking.spec.ts:126:5)
+------------------------------------------------------------------
+[app-debug.apk Android #0-14] Running: app-debug.apk on Android
+[app-debug.apk Android #0-14] Session ID: 583af131-2ae6-4921-8b9a-1cde1ae45f81
+[app-debug.apk Android #0-14]
+[app-debug.apk Android #0-14] » tests/flows/booking/mobile-01-experience-booking.spec.ts
+[app-debug.apk Android #0-14] mobile-flow-booking
+[app-debug.apk Android #0-14]    ✓ mobile BKG-001 | Traveler books the created experience: 2 paid and 2 pending
+[app-debug.apk Android #0-14]
+[app-debug.apk Android #0-14] 1 passing (4m 55.7s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-15] Running: app-debug.apk on Android
+[app-debug.apk Android #0-15] Session ID: 80602355-f394-434b-a316-4bd4f936c457
+[app-debug.apk Android #0-15]
+[app-debug.apk Android #0-15] » tests/flows/booking/mobile-02-traveler-bookings-after-bookings.spec.ts
+[app-debug.apk Android #0-15] mobile-flow-traveler-bookings
+[app-debug.apk Android #0-15]    ✓ mobile DSH-002 | Bookings and Transaction History show the paid and pending bookings
+[app-debug.apk Android #0-15]
+[app-debug.apk Android #0-15] 1 passing (1m 2.7s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-16] Running: app-debug.apk on Android
+[app-debug.apk Android #0-16] Session ID: d0e1868f-42b0-438a-8eb9-9b29fa787307
+[app-debug.apk Android #0-16]
+[app-debug.apk Android #0-16] » tests/flows/booking/mobile-03-localite-bookings-after-bookings.spec.ts
+[app-debug.apk Android #0-16] mobile-flow-localite-bookings
+[app-debug.apk Android #0-16]    ✓ mobile LBK-001 | Localite sees the traveler bookings, transactions, and earnings
+[app-debug.apk Android #0-16]
+[app-debug.apk Android #0-16] 1 passing (1m 49s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-17] Running: app-debug.apk on Android
+[app-debug.apk Android #0-17] Session ID: f0a3e11a-fcdd-423f-828d-10870d69f218
+[app-debug.apk Android #0-17]
+[app-debug.apk Android #0-17] » tests/flows/booking/mobile-04-traveler-cancel-booking.spec.ts
+[app-debug.apk Android #0-17] mobile-flow-traveler-cancel
+[app-debug.apk Android #0-17]    ✓ mobile CNL-001 | Traveler cancels an On Going and a pending booking; the localite sees them cancelled
+[app-debug.apk Android #0-17]
+[app-debug.apk Android #0-17] 1 passing (1m 48.8s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-18] Running: app-debug.apk on Android
+[app-debug.apk Android #0-18] Session ID: b4dc9855-a03c-4fd1-ae23-6963949ee548
+[app-debug.apk Android #0-18]
+[app-debug.apk Android #0-18] » tests/flows/booking/mobile-05-localite-cancel-booking.spec.ts
+[app-debug.apk Android #0-18] mobile-flow-localite-cancel
+[app-debug.apk Android #0-18]    ✖ mobile LCN-001 | Localite cancels an On Going and a pending booking; the traveler sees them cancelled
+[app-debug.apk Android #0-18]
+[app-debug.apk Android #0-18] 1 failing (3m 6.5s)
+[app-debug.apk Android #0-18]
+[app-debug.apk Android #0-18] 1) mobile-flow-localite-cancel mobile LCN-001 | Localite cancels an On Going and a pending booking; the traveler sees them cancelled
+[app-debug.apk Android #0-18] Step "Cancel the pending booking" failed: element ("//android.widget.EditText[starts-with(@hint, "Please write your reason here")]") still displayed after 60000ms
+[app-debug.apk Android #0-18] Error: Step "Cancel the pending booking" failed: element ("//android.widget.EditText[starts-with(@hint, "Please write your reason here")]") still displayed after 60000ms
+[app-debug.apk Android #0-18]     at step (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/helpers/mobile-step.ts:11:11)
+[app-debug.apk Android #0-18]     at async Context.<anonymous> (/home/runner/work/Imerzn-MobileTest/Imerzn-MobileTest/tests/flows/booking/mobile-05-localite-cancel-booking.spec.ts:49:5)
+------------------------------------------------------------------
+[app-debug.apk Android #0-18] Running: app-debug.apk on Android
+[app-debug.apk Android #0-18] Session ID: fb474560-85e8-4867-90c2-b0cc41850f58
+[app-debug.apk Android #0-18]
+[app-debug.apk Android #0-18] » tests/flows/booking/mobile-05-localite-cancel-booking.spec.ts
+[app-debug.apk Android #0-18] mobile-flow-localite-cancel
+[app-debug.apk Android #0-18]    ✓ mobile LCN-001 | Localite cancels an On Going and a pending booking; the traveler sees them cancelled
+[app-debug.apk Android #0-18]
+[app-debug.apk Android #0-18] 1 passing (2m 55.7s)
+
+
+Spec Files:	 17 passed, 7 retries, 2 failed, 19 total (100% completed) in 00:47:34  
+
