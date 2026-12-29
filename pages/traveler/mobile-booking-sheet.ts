@@ -1,5 +1,5 @@
 import { toPickerDayLabel } from '@data/traveler/mobile-booking-data';
-import { byLabel, byLabelStart, fillField, scrollTo } from '@helpers/mobile-elements';
+import { byLabel, byLabelStart, fillField } from '@helpers/mobile-elements';
 
 /**
  * Booking an experience as a traveler: the experience card on the Experiences tab, the
@@ -57,18 +57,6 @@ export class MobileBookingSheet {
 
   get bookButton() {
     return browser.$('//android.widget.Button[@content-desc="Book"]');
-  }
-
-  /**
-   * Open the experience from the Experiences tab (scrolling down to its card) and wait for its
-   * details. maxSwipes: how far down the list to look (the app has no search by title).
-   */
-  async openExperience(title: string, maxSwipes = 10): Promise<void> {
-    const card = this.experienceCard(title);
-    await card.waitForExist({ timeout: 30_000 }).catch(() => {});
-    await scrollTo(card, 'down', maxSwipes);
-    await card.click();
-    await this.bookExperienceButton.waitForDisplayed({ timeout: 60_000 });
   }
 
   /**

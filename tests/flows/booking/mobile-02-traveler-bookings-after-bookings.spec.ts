@@ -36,6 +36,7 @@ describe('mobile-flow-traveler-bookings', () => {
       await bookingsPage.open();
       for (const booking of paid) {
         await bookingsPage.expectStatus(booking.bookingId, /^On Going$/);
+        await bookingsPage.revealCancelTrip(booking.bookingId);
         await expect(bookingsPage.cancelTripButton(booking.bookingId)).toBeDisplayed();
       }
       for (const booking of pending) {

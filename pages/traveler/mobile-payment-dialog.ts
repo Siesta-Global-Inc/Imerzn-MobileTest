@@ -132,7 +132,7 @@ export class MobilePaymentDialog {
    * before it is seen, as on 2026-10-22 when booking 4058 was paid).
    */
   async payAndVerify(): Promise<void> {
-    await this.swipeDialogTo(this.payButton);
+    await this.revealPayButton();
     await this.payButton.click();
     const backOnExperiences = byLabelStart('Experiences\nTab 1');
     await browser.waitUntil(
@@ -150,22 +150,41 @@ export class MobilePaymentDialog {
     await this.heading.waitForDisplayed({ reverse: true, timeout: 60_000 });
   }
 
-  /** Swipe up in the middle of the dialog until the element is on screen. */
+  /** The Pay button can be exposed to accessibility while only its top edge
+   * is visible below Postal Code. Position it before the single submission. */
+  private async revealPayButton(): Promise<void> {
+    const { width, height } = await browser.getWindowSize();
+    for (let swipe = 0; swipe <= 5; swipe += 1) {
+      const button = this.payButton;
+      if (await button.isDisplayed().catch(() => false)) {
+        const { y } = await button.getLocation();
+        if (y < 0) break;
+        if (y < height * 0.9) return;
+      }
+      if (swipe < 5) await this.swipeDialog(width, height);
+    }
+    throw new Error('Pay is missing or clipped at the dialog edge. Payment was not submitted.');
+  }
+
   private async swipeDialogTo(element: ReturnType<typeof browser.$>): Promise<void> {
     const { width, height } = await browser.getWindowSize();
     for (let swipe = 0; swipe < 5 && !(await element.isDisplayed().catch(() => false)); swipe += 1) {
-      await browser
-        .action('pointer', { parameters: { pointerType: 'touch' } })
-        .move({ x: Math.round(width / 2), y: Math.round(height * 0.75) })
-        .down()
-        .pause(100)
-        .move({ duration: 800, x: Math.round(width / 2), y: Math.round(height * 0.35) })
-        .pause(400)
-        .up()
-        .perform();
-      await browser.pause(1_000);
+      await this.swipeDialog(width, height);
     }
     await element.waitForDisplayed({ timeout: 10_000 });
+  }
+
+  private async swipeDialog(width: number, height: number): Promise<void> {
+    await browser
+      .action('pointer', { parameters: { pointerType: 'touch' } })
+      .move({ x: Math.round(width / 2), y: Math.round(height * 0.75) })
+      .down()
+      .pause(100)
+      .move({ duration: 800, x: Math.round(width / 2), y: Math.round(height * 0.35) })
+      .pause(400)
+      .up()
+      .perform();
+    await browser.pause(1_000);
   }
 
   /** Open a Country/State/City list, search the value, and pick it. */
