@@ -150,7 +150,8 @@ describe('mobile-referral-program', () => {
     await step(`Traveler: open "${referral.experience.title}"`, async () => {
       await loginAsTraveler(traveler);
       await homePage.experiencesTab.click();
-      await bookingSheet.openExperience(referral.experience.title, 40);
+      // The feed is paginated and the fixed referral listing can be far below recent entries.
+      await bookingSheet.searchAndOpenExperience(referral.experience.title);
     });
 
     // Step 7: Book for today; if today has no start time left, book tomorrow.

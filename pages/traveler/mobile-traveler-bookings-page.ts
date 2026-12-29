@@ -2,7 +2,7 @@ import type { MobileCreatedBooking } from '@data/state/mobile-created-bookings';
 
 /** Statuses in the Bookings filter menu. */
 export type MobileBookingStatusFilter = 'All' | 'Pending' | 'On Going' | 'Completed' | 'Cancelled' | 'Expired';
-import { byLabel, byLabelStart, fillField, inputByHint, centerOnScreen, openTab, scrollTo, xpathString } from '@helpers/mobile-elements';
+import { byLabel, byLabelStart, fillField, inputByHint, centerOnScreen, openTab, scrollTo, swipeScreen, xpathString } from '@helpers/mobile-elements';
 
 /**
  * Traveler "Bookings" tab. Each booking is a card whose label lists the localite, rating,
@@ -24,6 +24,21 @@ export class MobileTravelerBookingsPage {
 
   cancelTripButton(bookingId: string) {
     return this.card(bookingId).$('.//*[@content-desc="Cancel Trip"]');
+  }
+
+  /** A visible booking ID can still have its actions clipped by the bottom tabs.
+   * Scroll inside the list, then resolve the same ID again after Flutter redraws.
+   * Never fall back to another card's identically named button. */
+  async revealCancelTrip(bookingId: string): Promise<void> {
+    const card = this.card(bookingId);
+    await card.waitForDisplayed({ timeout: 10_000 });
+    if (await this.cancelTripButton(bookingId).isDisplayed()) return;
+    const { height } = await browser.getWindowSize();
+    const { y } = await card.getLocation();
+    if (y > height * 0.5) {
+      await swipeScreen('down');
+    }
+    await this.cancelTripButton(bookingId).waitForDisplayed({ timeout: 10_000 });
   }
 
   /** Reason box of the Cancel Trip sheet. */
@@ -137,6 +152,7 @@ export class MobileTravelerBookingsPage {
   /** Cancel Trip on the card, type the reason, and confirm. */
   async cancel(bookingId: string, reason: string): Promise<void> {
     await this.show(bookingId);
+    await this.revealCancelTrip(bookingId);
     await this.cancelTripButton(bookingId).click();
     await this.cancelReasonInput.waitForDisplayed({ timeout: 30_000 });
     await fillField(this.cancelReasonInput, reason);
